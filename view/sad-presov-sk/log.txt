@@ -1,59 +1,37 @@
 Agencies: SAD Prešov SK
 Feed Version: Unknown
 GTFS-to-HTML Version: 2.10.15
-Date Generated: 2026-12-02T20:09:53.336Z
-Timetable Page Count: 553
-Timetable Count: 553
-Calendar Service ID Count: 1407
-Route Count: 553
-Trip Count: 4614
-Stop Count: 13156
+Date Generated: 2026-12-03T23:50:23.883Z
+Timetable Page Count: 569
+Timetable Count: 569
+Calendar Service ID Count: 1827
+Route Count: 569
+Trip Count: 6068
+Stop Count: 13715
 Source: .tmp/tidy-gtfs/sad-presov-sk
 
 Warnings:
-No trips found for route_id=1h, direction_id=1, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","1l","v"], timetable_id=1h|0000011|1
-No timetables found for timetable_page_id=1h|0000011|1
-No trips found for route_id=e, direction_id=0, service_ids=["18","8","n","1w","e","1n","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","v"], timetable_id=e|0000010|0
-No timetables found for timetable_page_id=e|0000010|0
-No trips found for route_id=e, direction_id=0, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","1l","v"], timetable_id=e|0000011|0
-No timetables found for timetable_page_id=e|0000011|0
-No trips found for route_id=26, direction_id=0, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","1h","3","2","w","z","q","j","m","1f","11","1r","1","19","1l","v"], timetable_id=26|0000001|0
-No timetables found for timetable_page_id=26|0000001|0
-No trips found for route_id=26, direction_id=0, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","1h","3","2","w","z","q","j","m","1f","11","1r","1","19","1l","v"], timetable_id=26|0000001|0
-No timetables found for timetable_page_id=26|0000001|0
-No trips found for route_id=26, direction_id=0, service_ids=["18","8","n","1w","e","1n","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","v"], timetable_id=26|0000010|0
-No timetables found for timetable_page_id=26|0000010|0
-No trips found for route_id=u, direction_id=0, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","1l","v"], timetable_id=u|0000011|0
-No timetables found for timetable_page_id=u|0000011|0
-No trips found for route_id=1w, direction_id=1, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","1h","3","2","w","z","q","j","m","1f","11","1r","1","19","1l","v"], timetable_id=1w|0000001|1
-No timetables found for timetable_page_id=1w|0000001|1
-No trips found for route_id=1w, direction_id=1, service_ids=["18","8","n","1w","e","1n","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","v"], timetable_id=1w|0000010|1
-No timetables found for timetable_page_id=1w|0000010|1
-No trips found for route_id=1w, direction_id=1, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","1l","v"], timetable_id=1w|0000011|1
-No timetables found for timetable_page_id=1w|0000011|1
-No trips found for route_id=27, direction_id=0, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","1h","3","2","w","z","q","j","m","1f","11","1r","1","19","1l","v"], timetable_id=27|0000001|0
-No timetables found for timetable_page_id=27|0000001|0
-No trips found for route_id=h, direction_id=0, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","1h","3","2","w","z","q","j","m","1f","11","1r","1","19","1l","v"], timetable_id=h|0000001|0
-No timetables found for timetable_page_id=h|0000001|0
-No trips found for route_id=h, direction_id=0, service_ids=["18","8","n","1w","e","1n","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","v"], timetable_id=h|0000010|0
-No timetables found for timetable_page_id=h|0000010|0
-No trips found for route_id=23, direction_id=0, service_ids=["18","8","n","1w","e","1n","l","c","d","g","y","t","u","17","1a","1i","13","b","1e","1p","14","f","6","o","a","1q","x","1s","1j","1r","1","19","9","12","1m","4"], timetable_id=23|1111100|0
-No timetables found for timetable_page_id=23|1111100|0
-No trips found for route_id=23, direction_id=0, service_ids=["18","8","n","1w","e","1n","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","v"], timetable_id=23|0000010|0
-No timetables found for timetable_page_id=23|0000010|0
-No trips found for route_id=23, direction_id=0, service_ids=["18","8","n","1w","e","1n","l","c","d","g","y","t","u","17","1a","1i","13","b","1e","1p","14","f","6","o","a","1q","x","1s","1j","1r","1","19","9","12","1m","4"], timetable_id=23|1111100|0
-No timetables found for timetable_page_id=23|1111100|0
-No trips found for route_id=1f, direction_id=0, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","1l","v"], timetable_id=1f|0000011|0
-No timetables found for timetable_page_id=1f|0000011|0
-No trips found for route_id=1l, direction_id=0, service_ids=["18","8","n","1w","e","1n","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","v"], timetable_id=1l|0000010|0
-No timetables found for timetable_page_id=1l|0000010|0
-No trips found for route_id=1l, direction_id=0, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","1h","3","2","w","z","q","j","m","1f","11","1r","1","19","1l","v"], timetable_id=1l|0000001|0
-No timetables found for timetable_page_id=1l|0000001|0
-No trips found for route_id=t, direction_id=1, service_ids=["18","8","n","1w","e","1n","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","v"], timetable_id=t|0000010|1
-No timetables found for timetable_page_id=t|0000010|1
-No trips found for route_id=21, direction_id=1, service_ids=["18","8","n","1w","e","1n","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","v"], timetable_id=21|0000010|1
-No timetables found for timetable_page_id=21|0000010|1
-No trips found for route_id=21, direction_id=0, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","1h","3","2","w","z","q","j","m","1f","11","1r","1","19","1l","v"], timetable_id=21|0000001|0
-No timetables found for timetable_page_id=21|0000001|0
-No trips found for route_id=17, direction_id=0, service_ids=["18","8","n","1w","e","1n","1v","r","16","1g","15","p","1c","10","1k","1q","h","1b","1t","i","5","s","7","1u","1o","1h","3","2","w","z","q","j","m","1f","11","1s","1j","1r","1","19","k","1l","v"], timetable_id=17|0000011|0
-No timetables found for timetable_page_id=17|0000011|0
+No trips found for route_id=28, direction_id=0, service_ids=["b","6","1","a","c","d","8"], timetable_id=28|0000010|0
+No timetables found for timetable_page_id=28|0000010|0
+No trips found for route_id=1t, direction_id=0, service_ids=["b","2","5","9","4","6","1","a","c","d","8"], timetable_id=1t|0000011|0
+No timetables found for timetable_page_id=1t|0000011|0
+No trips found for route_id=r, direction_id=0, service_ids=["b","2","5","9","4","1","a","d","8"], timetable_id=r|0000001|0
+No timetables found for timetable_page_id=r|0000001|0
+No trips found for route_id=r, direction_id=0, service_ids=["b","6","1","a","c","d","8"], timetable_id=r|0000010|0
+No timetables found for timetable_page_id=r|0000010|0
+No trips found for route_id=r, direction_id=0, service_ids=["b","2","5","9","4","6","1","a","c","d","8"], timetable_id=r|0000011|0
+No timetables found for timetable_page_id=r|0000011|0
+No trips found for route_id=1i, direction_id=0, service_ids=["b","2","5","9","4","6","1","a","c","d","8"], timetable_id=1i|0000011|0
+No timetables found for timetable_page_id=1i|0000011|0
+No trips found for route_id=1n, direction_id=0, service_ids=["b","2","5","9","4","6","1","a","c","d","8"], timetable_id=1n|0000011|0
+No timetables found for timetable_page_id=1n|0000011|0
+No trips found for route_id=1q, direction_id=1, service_ids=["b","2","5","9","4","6","1","a","c","d","8"], timetable_id=1q|0000011|1
+No timetables found for timetable_page_id=1q|0000011|1
+No trips found for route_id=1w, direction_id=0, service_ids=["b","2","5","9","4","1","a","d","8"], timetable_id=1w|0000001|0
+No timetables found for timetable_page_id=1w|0000001|0
+No trips found for route_id=i, direction_id=0, service_ids=["b","6","1","a","c","d","8"], timetable_id=i|0000010|0
+No timetables found for timetable_page_id=i|0000010|0
+No trips found for route_id=i, direction_id=0, service_ids=["b","3","7","4","c","d","8"], timetable_id=i|1111100|0
+No timetables found for timetable_page_id=i|1111100|0
+No trips found for route_id=24, direction_id=1, service_ids=["b","6","1","a","c","d","8"], timetable_id=24|0000010|1
+No timetables found for timetable_page_id=24|0000010|1
