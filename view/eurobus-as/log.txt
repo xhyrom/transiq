@@ -1,7 +1,7 @@
 Agencies: eurobus, a.s.
 Feed Version: Unknown
 GTFS-to-HTML Version: 2.10.15
-Date Generated: 2026-12-28T04:16:02.432Z
+Date Generated: 2026-12-29T05:56:30.680Z
 Timetable Page Count: 773
 Timetable Count: 773
 Calendar Service ID Count: 2659
@@ -11,25 +11,25 @@ Stop Count: 15900
 Source: .tmp/tidy-gtfs/eurobus-as
 
 Warnings:
-No trips found for route_id=31, direction_id=0, service_ids=["f","8","c","9","o","m","n","4","3","e","h","d","5","7","a","6","j","i","k","1"], timetable_id=31|0000011|0
-No timetables found for timetable_page_id=31|0000011|0
-No trips found for route_id=22, direction_id=0, service_ids=["f","8","c","9","o","m","n","4","3","e","h","d","5","7","a","6","j","i","k","1"], timetable_id=22|0000011|0
-No timetables found for timetable_page_id=22|0000011|0
-No trips found for route_id=35, direction_id=0, service_ids=["f","8","c","9","o","m","n","4","3","e","h","d","5","7","a","6","j","i","k","1"], timetable_id=35|0000011|0
-No timetables found for timetable_page_id=35|0000011|0
-No trips found for route_id=35, direction_id=0, service_ids=["f","8","c","4","3","e","h","d","5","7","a","6","j","k","1"], timetable_id=35|0000010|0
-No timetables found for timetable_page_id=35|0000010|0
-No trips found for route_id=35, direction_id=0, service_ids=["f","8","c","9","o","m","n","3","e","h","5","7","a","6","i","k","1"], timetable_id=35|0000001|0
-No timetables found for timetable_page_id=35|0000001|0
-No trips found for route_id=24, direction_id=1, service_ids=["f","8","c","9","o","m","n","4","3","e","h","d","5","7","a","6","j","i","k","1"], timetable_id=24|0000011|1
-No timetables found for timetable_page_id=24|0000011|1
-No trips found for route_id=w, direction_id=1, service_ids=["f","8","c","2","l","m","n","d","5","7","a","6","g","1"], timetable_id=w|1111100|1
-No timetables found for timetable_page_id=w|1111100|1
-No trips found for route_id=2t, direction_id=0, service_ids=["f","8","c","9","o","m","n","4","3","e","h","d","5","7","a","6","j","i","k","1"], timetable_id=2t|0000011|0
-No timetables found for timetable_page_id=2t|0000011|0
-No trips found for route_id=18, direction_id=1, service_ids=["f","8","c","2","l","m","n","d","5","7","a","6","g","1"], timetable_id=18|1111100|1
-No timetables found for timetable_page_id=18|1111100|1
-No trips found for route_id=b, direction_id=1, service_ids=["f","8","c","9","o","m","n","4","3","e","h","d","5","7","a","6","j","i","k","1"], timetable_id=b|0000011|1
-No timetables found for timetable_page_id=b|0000011|1
-No trips found for route_id=b, direction_id=1, service_ids=["f","8","c","9","o","m","n","4","3","e","h","d","5","7","a","6","j","i","k","1"], timetable_id=b|0000011|1
-No timetables found for timetable_page_id=b|0000011|1
+No trips found for route_id=u, direction_id=0, service_ids=["o","a","d","5","7","1","2","j","8","i","k","h","4","f","n","9","l","c","m","g"], timetable_id=u|0000011|0
+No timetables found for timetable_page_id=u|0000011|0
+No trips found for route_id=2k, direction_id=0, service_ids=["o","a","d","5","7","1","2","j","8","i","k","h","4","f","n","9","l","c","m","g"], timetable_id=2k|0000011|0
+No timetables found for timetable_page_id=2k|0000011|0
+No trips found for route_id=i, direction_id=0, service_ids=["o","a","d","5","7","1","2","8","i","k","4","f","n","9","c","m","g"], timetable_id=i|0000001|0
+No timetables found for timetable_page_id=i|0000001|0
+No trips found for route_id=i, direction_id=0, service_ids=["o","a","d","5","7","1","2","j","8","i","k","h","4","f","n","9","l","c","m","g"], timetable_id=i|0000011|0
+No timetables found for timetable_page_id=i|0000011|0
+No trips found for route_id=i, direction_id=0, service_ids=["o","a","d","j","8","i","k","h","4","f","n","9","l","m","g"], timetable_id=i|0000010|0
+No timetables found for timetable_page_id=i|0000010|0
+No trips found for route_id=s, direction_id=1, service_ids=["o","a","d","5","7","1","2","j","8","i","k","h","4","f","n","9","l","c","m","g"], timetable_id=s|0000011|1
+No timetables found for timetable_page_id=s|0000011|1
+No trips found for route_id=4, direction_id=1, service_ids=["o","a","d","6","b","1","2","h","4","f","n","9","e","g"], timetable_id=4|1111100|1
+No timetables found for timetable_page_id=4|1111100|1
+No trips found for route_id=28, direction_id=0, service_ids=["o","a","d","5","7","1","2","j","8","i","k","h","4","f","n","9","l","c","m","g"], timetable_id=28|0000011|0
+No timetables found for timetable_page_id=28|0000011|0
+No trips found for route_id=1f, direction_id=1, service_ids=["o","a","d","6","b","1","2","h","4","f","n","9","e","g"], timetable_id=1f|1111100|1
+No timetables found for timetable_page_id=1f|1111100|1
+No trips found for route_id=13, direction_id=1, service_ids=["o","a","d","5","7","1","2","j","8","i","k","h","4","f","n","9","l","c","m","g"], timetable_id=13|0000011|1
+No timetables found for timetable_page_id=13|0000011|1
+No trips found for route_id=13, direction_id=1, service_ids=["o","a","d","5","7","1","2","j","8","i","k","h","4","f","n","9","l","c","m","g"], timetable_id=13|0000011|1
+No timetables found for timetable_page_id=13|0000011|1
